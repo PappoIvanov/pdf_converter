@@ -1,2 +1,4 @@
 tkinterdnd2
 docx2pdf
+docling
+ftfy
